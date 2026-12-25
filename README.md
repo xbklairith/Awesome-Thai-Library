@@ -118,7 +118,7 @@
 - [react-thailand-address-typeahead](https://github.com/zapkub/react-thailand-address-typeahead) `[React]` คอมโพเนนต์ autocomplete ที่อยู่ไทย
 - [thai-data](https://github.com/niawjunior/thai-data) `[JS]` ข้อมูลตำบล/อำเภอ/จังหวัด (77 จังหวัด) อ้างอิงรหัสไปรษณีย์ โดยไม่ใช้ server
 - [thailand_gis](https://github.com/prasertcbs/thailand_gis) แผนที่ประเทศไทย (shapefile) แยกจังหวัด/อำเภอ/ตำบล
-- [thailand-map](https://github.com/nuttakulsv/thailand-map) `[JS]` แผนที่ประเทศไทย 77 จังหวัด 928 อำเภอ (SVG, GeoJSON, TopoJSON) พร้อมเว็บระบายสีแผนที่จากตาราง Excel
+- [thailand-map](https://github.com/nuttakulsv/thailand-map) `[TypeScript]` แผนที่ประเทศไทย 77 จังหวัด 928 อำเภอ (SVG, GeoJSON, TopoJSON) พร้อมเว็บระบายสีแผนที่จากตาราง Excel
 
 ## ID & Tax Validation
 #### ตรวจสอบเลขบัตรประชาชนและเลขประจำตัวผู้เสียภาษี
@@ -174,7 +174,7 @@
 #### เครื่องมือไทยอื่น ๆ ที่ไม่จำกัดเฉพาะด้านภาษา
 
 - [PDPA-Consent](https://github.com/iamapinan/PDPA-Consent) `[WordPress]` ปลั๊กอินขอความยินยอมตาม พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA)
-- [thai-lottery-api](https://github.com/nuttakulsv/thai-lottery-api) `[JS]` ผลสลากกินแบ่งรัฐบาลย้อนหลังถึงปี 2553 เป็น JSON ไม่ต้องใช้คีย์ พร้อมฟังก์ชันตรวจสลาก
+- [thai-lottery-api](https://github.com/nuttakulsv/thai-lottery-api) `[TypeScript]` ผลสลากกินแบ่งรัฐบาลย้อนหลังถึงปี 2553 เป็น JSON ไม่ต้องใช้คีย์ พร้อมฟังก์ชันตรวจสลาก
 - [easylist-thailand](https://github.com/easylist-thailand/easylist-thailand) รายการกรองโฆษณา (adblock) สำหรับเว็บไซต์ไทย
 - [howtotax](https://github.com/taepras/howtotax) เครื่องมือแสดงภาพการคำนวณภาษีเงินได้บุคคลธรรมดาแบบขั้นบันได
 - [covidthailand](https://github.com/djay/covidthailand) รวมและเผยแพร่ข้อมูลโควิด-19 ของประเทศไทยจากหลายแหล่ง

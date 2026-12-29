@@ -113,7 +113,7 @@
 - [jquery.Thailand.js](https://github.com/earthchie/jquery.Thailand.js) `[JS]` ตัวช่วยกรอกที่อยู่ไทยแบบ Auto Complete โดยไม่ต้องใช้ Server Side
 - [thai-address-universal](https://github.com/ophoomo/thai-address-universal) `[TypeScript]` ไลบรารีที่อยู่ไทย รองรับทั้ง Node และเบราว์เซอร์ (เขียนใหม่จาก thai-address-database)
 - [thailand-geography-json](https://github.com/thailand-geography-data/thailand-geography-json) ข้อมูล JSON จังหวัด/อำเภอ/ตำบล/รหัสไปรษณีย์
-- [geothai](https://github.com/GeoThai/npm-packages) `[JS]` แพ็กเกจเข้าถึงข้อมูลภูมิศาสตร์ไทยแบบละเอียด
+- [GeoThai](https://geothai.fasu.dev) `[TypeScript/Python]` ข้อมูลจังหวัด/อำเภอ/ตำบล/รหัสไปรษณีย์ตามรหัสกรมการปกครอง มี [`@geothai/core`](https://github.com/GeoThai/npm-packages) สำหรับค้นหา, `@geothai/address-kit` สำหรับฟอร์มที่อยู่, [`geothai`](https://pypi.org/project/geothai/) สำหรับ Python และไฟล์ [JSON/CSV/Excel/SQLite](https://github.com/GeoThai/data)
 - [thai-address-database](https://github.com/Sellsuki/thai-address-database) `[JS]` ฐานข้อมูลที่อยู่ไทยฝั่ง client พร้อมค้นหาจังหวัด/อำเภอ/รหัสไปรษณีย์
 - [react-thailand-address-typeahead](https://github.com/zapkub/react-thailand-address-typeahead) `[React]` คอมโพเนนต์ autocomplete ที่อยู่ไทย
 - [thai-data](https://github.com/niawjunior/thai-data) `[JS]` ข้อมูลตำบล/อำเภอ/จังหวัด (77 จังหวัด) อ้างอิงรหัสไปรษณีย์ โดยไม่ใช้ server
